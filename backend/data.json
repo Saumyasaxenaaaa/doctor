@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "1786280752057",
+      "name": "Saumya Saxena",
+      "email": "saumyasaxena41@gmail.com",
+      "passwordHash": "$2b$10$OFCvG2iWpr0JueObGbIEq.AJ3Wo/9BhKMPTuRtdsK0jUZb.iFCxdm"
+    },
+    {
+      "id": "1786280857069",
+      "name": "Ananta Saxena",
+      "email": "anantasaxena41@gmail.com",
+      "passwordHash": "$2b$10$xWAcWaAHmUTi1nKhuGmT/.ur7r1MeMHql2wM9ULCA6bB27tGodLIu"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "1786280772676",
+      "userId": "1786280752057",
+      "name": "Saumya Saxena",
+      "service": "Dermatology",
+      "date": "2026-08-15",
+      "time": "18:39",
+      "notes": "",
+      "status": "Booked"
+    }
+  ]
+}
